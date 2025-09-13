@@ -1,0 +1,14 @@
+Linked List Questions:
+
+	1)	Add fun       --> start , mid , position
+	2)	Delete fun --> start , mid , position
+	3)	Search fun 
+	4)	Reverse    
+	5)	Remove duplicates --> Sorted , Unsorted
+	6)	Check Loop
+	6)	Sorting --> increasing , decreasing
+	8)	Palindrome Check --> Simple , Recursively
+	9)	Count nodes --> simple , recursion
+      10)	Merging LinkedList
+     11)	Find Middle --> simple , recursively
+     12)	Printing/ traversing --> simple , recursively

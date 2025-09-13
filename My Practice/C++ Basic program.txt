@@ -1,0 +1,33 @@
+Beginning of C++
+
+Variables Test:
+
+int x = 2147483647
+long y = 2147483648    Long Upper Limit = 9223372036854775807
+float = 3.40282e+38    // 3.40282 * 10^38  Upper Lmit of float
+double = 3.40282e+39
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+    cout<<"Hello World"<<endl;
+    cout<<"C++ Beginning"<<endl;
+    cout<<4<<"\n";
+    cout<<"4+3"<<endl;
+    cout<<4+3<<endl;
+    cout<<"4*3"<<endl;
+    cout<<4*3<<endl;
+    return 0;
+}
+
+Outpt:
+
+Hello World
+C++ Beginning
+4
+4+3
+7
+4*3
+12

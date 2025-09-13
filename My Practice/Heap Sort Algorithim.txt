@@ -1,0 +1,16 @@
+Heap Sort Algorithim:
+
+     * First convert the array into a max heap using heapify.
+     * The array elements are re-arranged to follow heap properties.
+     * Then one by one delete the root node of the Max-heap and replace it with the last node and heapify.
+     * Repeat this process while size of heap is greater than 1. 
+     * First find the max (or min) element and swap it with the last (or first).
+     * We repeat the same process for the remaining elements.
+     
+
+Working of Heap Sort:
+
+Step1:  Treat the Array as a Complete Binary Tree
+Step 2: Build a Max Heap
+Step 3: Sort the array by placing largest element at end of unsorted array.
+ 
